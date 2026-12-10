@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T05:37:45.726Z",
-  "lastRunAt": "2026-12-10T05:37:45.717Z",
+  "generatedAt": "2026-12-10T21:27:45.027Z",
+  "lastRunAt": "2026-12-10T21:27:45.015Z",
   "lastRunStoppedBecause": "repo budget",
   "totals": {
-    "reposScanned": 16296,
-    "reposDiscovered": 61008,
+    "reposScanned": 16336,
+    "reposDiscovered": 61156,
     "findings": 2000,
     "historical": 0
   },
   "severity": {
     "critical": 1,
     "high": 1,
-    "medium": 2,
-    "low": 1996
+    "medium": 3,
+    "low": 1995
   },
   "coverage": {
     "discoveryComplete": true,
@@ -24,7 +24,7 @@
   "topPatterns": [
     {
       "name": "High-entropy string",
-      "count": 1990
+      "count": 1989
     },
     {
       "name": "Generic Password Assignment",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Basic Auth in URL",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Private Key Block",
@@ -53,12 +53,12 @@
       "count": 268
     },
     {
-      "name": "undees",
-      "count": 249
-    },
-    {
       "name": "pka",
       "count": 218
+    },
+    {
+      "name": "undees",
+      "count": 214
     },
     {
       "name": "jayfresh",
@@ -73,377 +73,377 @@
       "count": 94
     },
     {
+      "name": "matthieu",
+      "count": 50
+    },
+    {
       "name": "ostinelli",
       "count": 32
     },
     {
       "name": "oppian",
       "count": 15
-    },
-    {
-      "name": "thorsten",
-      "count": 15
     }
   ],
   "recentRepos": [
     {
-      "fullName": "arodland/Catalyst-Plugin-AccessLog",
+      "fullName": "briandoll/git-svn-scripts",
       "private": false,
       "findings": 0,
       "historical": 0,
-      "filesScanned": 7,
-      "scannedAt": "2026-12-10T05:36:05.247Z",
+      "filesScanned": 9,
+      "scannedAt": "2026-12-10T21:26:40.014Z",
       "watchlist": false
     },
     {
-      "fullName": "hakobe/Ossia",
+      "fullName": "ThomasAdam/tmux-cvs-archived",
       "private": false,
-      "findings": 0,
+      "findings": 6,
       "historical": 0,
-      "filesScanned": 17,
-      "scannedAt": "2026-12-10T05:36:06.400Z",
+      "filesScanned": 184,
+      "scannedAt": "2026-12-10T21:26:44.837Z",
       "watchlist": false
     },
     {
-      "fullName": "Harcion/Sjoe",
+      "fullName": "rmurphey/jqfundamentals",
       "private": false,
-      "findings": 0,
+      "findings": 1,
       "historical": 0,
-      "filesScanned": 19,
-      "scannedAt": "2026-12-10T05:36:07.427Z",
+      "filesScanned": 110,
+      "scannedAt": "2026-12-10T21:26:47.594Z",
       "watchlist": false
     },
     {
-      "fullName": "kumudhachari/global_filter_redmine_plugin",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 10,
-      "scannedAt": "2026-12-10T05:36:08.200Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "PatrikStenmark/gd2-ffi",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 15,
-      "scannedAt": "2026-12-10T05:36:09.403Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "spjoe/llfs",
-      "private": false,
-      "findings": 98,
-      "historical": 0,
-      "filesScanned": 300,
-      "scannedAt": "2026-12-10T05:36:21.994Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "html/PI",
-      "private": false,
-      "findings": 8,
-      "historical": 0,
-      "filesScanned": 300,
-      "scannedAt": "2026-12-10T05:36:32.290Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "johnelse/sc-utils",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 5,
-      "scannedAt": "2026-12-10T05:36:32.753Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "johnelse/effectslab",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 5,
-      "scannedAt": "2026-12-10T05:36:33.720Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "oksoftware/GoGoogleMaps",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 2,
-      "scannedAt": "2026-12-10T05:36:34.635Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "midore/amazon-jp-api",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 4,
-      "scannedAt": "2026-12-10T05:36:35.663Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "caprazzo/fermal",
-      "private": false,
-      "findings": 3,
-      "historical": 0,
-      "filesScanned": 19,
-      "scannedAt": "2026-12-10T05:36:37.133Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jayfresh/AjaxReq",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 5,
-      "scannedAt": "2026-12-10T05:36:37.734Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "tehwalrus/h2j9k-code",
+      "fullName": "dzh1984/github_contest",
       "private": false,
       "findings": 0,
       "historical": 0,
       "filesScanned": 1,
-      "scannedAt": "2026-12-10T05:36:38.631Z",
+      "scannedAt": "2026-12-10T21:26:48.017Z",
       "watchlist": false
     },
     {
-      "fullName": "atomatt/pmonit",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 6,
-      "scannedAt": "2026-12-10T05:36:39.765Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jayfresh/HSBC-ScreenScraper",
-      "private": false,
-      "findings": 171,
-      "historical": 0,
-      "filesScanned": 15,
-      "scannedAt": "2026-12-10T05:36:40.994Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "ashirley/reviki-old",
+      "fullName": "goerz/procimap",
       "private": false,
       "findings": 1,
       "historical": 0,
-      "filesScanned": 300,
-      "scannedAt": "2026-12-10T05:36:50.637Z",
+      "filesScanned": 23,
+      "scannedAt": "2026-12-10T21:26:49.447Z",
       "watchlist": false
     },
     {
-      "fullName": "somaproject/soma-python",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 8,
-      "scannedAt": "2026-12-10T05:36:51.137Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jayfresh/jsAutomatic",
-      "private": false,
-      "findings": 1,
-      "historical": 0,
-      "filesScanned": 24,
-      "scannedAt": "2026-12-10T05:36:52.611Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "rafaeljegundo/SWL",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 2,
-      "scannedAt": "2026-12-10T05:36:52.974Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jonleighton/find_or_create_by",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 8,
-      "scannedAt": "2026-12-10T05:36:54.218Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "ryanGT/systemid",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 65,
-      "scannedAt": "2026-12-10T05:36:56.970Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "thom-nic/WOL-Proxy",
-      "private": false,
-      "findings": 1,
-      "historical": 0,
-      "filesScanned": 38,
-      "scannedAt": "2026-12-10T05:36:58.383Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "dcneiner/In-Field-Labels-jQuery-Plugin",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 10,
-      "scannedAt": "2026-12-10T05:36:58.978Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "galro/Hammerfall-RPG-Helper",
+      "fullName": "sebastiandeutsch/nine_auth_engine",
       "private": false,
       "findings": 0,
       "historical": 0,
       "filesScanned": 1,
-      "scannedAt": "2026-12-10T05:36:59.762Z",
+      "scannedAt": "2026-12-10T21:26:49.940Z",
       "watchlist": false
     },
     {
-      "fullName": "p3lim-wow/pMinimap",
+      "fullName": "krisr/configit",
       "private": false,
       "findings": 0,
       "historical": 0,
-      "filesScanned": 7,
-      "scannedAt": "2026-12-10T05:37:01.936Z",
+      "filesScanned": 15,
+      "scannedAt": "2026-12-10T21:26:51.208Z",
       "watchlist": false
     },
     {
-      "fullName": "vijedi/testtrack_to_jira",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 2,
-      "scannedAt": "2026-12-10T05:37:02.744Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "oppian/oppian",
-      "private": false,
-      "findings": 15,
-      "historical": 0,
-      "filesScanned": 300,
-      "scannedAt": "2026-12-10T05:37:13.003Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jaredly/GameCC",
-      "private": false,
-      "findings": 94,
-      "historical": 0,
-      "filesScanned": 258,
-      "scannedAt": "2026-12-10T05:37:21.038Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "victorchi2009/merb_routing",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 17,
-      "scannedAt": "2026-12-10T05:37:21.881Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "CatChen/jsHelpers",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 80,
-      "scannedAt": "2026-12-10T05:37:24.709Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "acme/bisect-perl-using-git",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 5,
-      "scannedAt": "2026-12-10T05:37:25.194Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "makestory/whhhy",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 270,
-      "scannedAt": "2026-12-10T05:37:34.178Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "domm/Game-PerlInvaders",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 6,
-      "scannedAt": "2026-12-10T05:37:34.691Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "jmettraux/ruote-dm",
-      "private": false,
-      "findings": 2,
-      "historical": 0,
-      "filesScanned": 13,
-      "scannedAt": "2026-12-10T05:37:35.853Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "blacklight/Grassmann",
-      "private": false,
-      "findings": 779,
-      "historical": 0,
-      "filesScanned": 69,
-      "scannedAt": "2026-12-10T05:37:38.517Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "mhs/actionview-fields_for_with_template",
-      "private": false,
-      "findings": 0,
-      "historical": 0,
-      "filesScanned": 10,
-      "scannedAt": "2026-12-10T05:37:39.095Z",
-      "watchlist": false
-    },
-    {
-      "fullName": "mhs/numeric-sequence",
+      "fullName": "fperez/scipytut",
       "private": false,
       "findings": 0,
       "historical": 0,
       "filesScanned": 3,
-      "scannedAt": "2026-12-10T05:37:39.903Z",
+      "scannedAt": "2026-12-10T21:26:53.011Z",
       "watchlist": false
     },
     {
-      "fullName": "bledig/tuersteher",
+      "fullName": "jayallen/mt-plugin-dynamicpub",
       "private": false,
       "findings": 0,
       "historical": 0,
-      "filesScanned": 17,
-      "scannedAt": "2026-12-10T05:37:43.334Z",
+      "filesScanned": 6,
+      "scannedAt": "2026-12-10T21:26:54.117Z",
       "watchlist": false
     },
     {
-      "fullName": "ostinelli/misultin",
+      "fullName": "CodeOfficer/sinblog",
       "private": false,
-      "findings": 32,
+      "findings": 0,
       "historical": 0,
-      "filesScanned": 63,
-      "scannedAt": "2026-12-10T05:37:45.710Z",
+      "filesScanned": 14,
+      "scannedAt": "2026-12-10T21:26:55.181Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "jashmenn/gen_server_mock",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 53,
+      "scannedAt": "2026-12-10T21:26:57.082Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "jadahl/jgroups-android",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 300,
+      "scannedAt": "2026-12-10T21:27:03.151Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "nikz/soc_bootcamp",
+      "private": false,
+      "findings": 1,
+      "historical": 0,
+      "filesScanned": 45,
+      "scannedAt": "2026-12-10T21:27:04.677Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "matthieu/rhymeno",
+      "private": false,
+      "findings": 50,
+      "historical": 0,
+      "filesScanned": 300,
+      "scannedAt": "2026-12-10T21:27:12.075Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "takeshy/ruby_remotebackup",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 11,
+      "scannedAt": "2026-12-10T21:27:12.715Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "trinquity/naxxramas3.0",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 23,
+      "scannedAt": "2026-12-10T21:27:13.881Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "briandunn/flix4r",
+      "private": false,
+      "findings": 3,
+      "historical": 0,
+      "filesScanned": 34,
+      "scannedAt": "2026-12-10T21:27:15.300Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "clueless/github-contest",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 2,
+      "scannedAt": "2026-12-10T21:27:15.805Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "bradley-holt/bradley-holt.github.com",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 5,
+      "scannedAt": "2026-12-10T21:27:16.723Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "ctb/willow",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 27,
+      "scannedAt": "2026-12-10T21:27:18.432Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "Razale/Project",
+      "private": false,
+      "findings": 4,
+      "historical": 0,
+      "filesScanned": 125,
+      "scannedAt": "2026-12-10T21:27:21.775Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "patrickespake/tableless_model",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 22,
+      "scannedAt": "2026-12-10T21:27:22.567Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "CallGiuliano/LearnGit",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 1,
+      "scannedAt": "2026-12-10T21:27:23.127Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "p3lim-wow/Broker_Equipment",
+      "private": false,
+      "findings": 4,
+      "historical": 0,
+      "filesScanned": 24,
+      "scannedAt": "2026-12-10T21:27:24.758Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "icblenke/redmine-scrumdashboard-plugin",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 27,
+      "scannedAt": "2026-12-10T21:27:25.707Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "icblenke/redmine_messenger",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 27,
+      "scannedAt": "2026-12-10T21:27:26.817Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "p3lim-wow/oUF_Fader",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 2,
+      "scannedAt": "2026-12-10T21:27:27.451Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "Gues7/ip-eventscripts",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 7,
+      "scannedAt": "2026-12-10T21:27:28.272Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "josephruscio/josephruscio.github.com",
+      "private": false,
+      "findings": 3,
+      "historical": 0,
+      "filesScanned": 20,
+      "scannedAt": "2026-12-10T21:27:29.605Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "aeroevan/xmms2-notify",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 10,
+      "scannedAt": "2026-12-10T21:27:30.362Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "martinemde/reactorhacker",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 29,
+      "scannedAt": "2026-12-10T21:27:32.942Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "FCO/IdeiasBrilhantes",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 3,
+      "scannedAt": "2026-12-10T21:27:33.286Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "sarahmei/getset",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 4,
+      "scannedAt": "2026-12-10T21:27:34.323Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "RookieOne/AttachedAnimation",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 20,
+      "scannedAt": "2026-12-10T21:27:35.697Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "marcelor/django-mock-server",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 1,
+      "scannedAt": "2026-12-10T21:27:36.310Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "objectivelabs/AppleScript-Snippets",
+      "private": false,
+      "findings": 3,
+      "historical": 0,
+      "filesScanned": 19,
+      "scannedAt": "2026-12-10T21:27:37.684Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "foobarfighter/dojo-break-domsplitter",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 2,
+      "scannedAt": "2026-12-10T21:27:38.298Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "sh1mmer/github-challenge",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 0,
+      "scannedAt": "2026-12-10T21:27:39.224Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "quandyfactory/PyHtmlEdit",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 3,
+      "scannedAt": "2026-12-10T21:27:40.344Z",
+      "watchlist": false
+    },
+    {
+      "fullName": "mazpe/paquette",
+      "private": false,
+      "findings": 0,
+      "historical": 0,
+      "filesScanned": 172,
+      "scannedAt": "2026-12-10T21:27:45.006Z",
       "watchlist": false
     }
   ],
@@ -451,20 +451,20 @@
     "core": {
       "resource": "core",
       "limit": 5000,
-      "remaining": 4945,
-      "used": 55,
-      "resetAt": 1796884377000,
-      "at": 1796881063787
+      "remaining": 4951,
+      "used": 49,
+      "resetAt": 1796941412000,
+      "at": 1796938061165
     }
   },
   "runStats": {
     "reposScanned": 40,
-    "apiCalls": 53,
-    "rawCalls": 2306,
+    "apiCalls": 47,
+    "rawCalls": 1684,
     "rawThrottles": 0,
     "notModified": 0,
-    "seconds": 285,
-    "newFindings": 1205,
+    "seconds": 249,
+    "newFindings": 76,
     "findingsWithheldPrivate": 0
   }
 }
